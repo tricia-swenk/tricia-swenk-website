@@ -62,12 +62,6 @@ export const experience = [
     text: "Manage 600+ members with a 97% performance rating. Flagged onboarding and EMR workflow issues, identified a signup friction pattern behind early cancellations, and tested an internal AI tool.",
   },
   {
-    role: "Health & Wellness Consultant · Operations & Customer Experience",
-    company: "Wellgevity",
-    dates: "2025 – Oct 2026",
-    text: "Designed intake and prescription refill workflows for a new digital health service.",
-  },
-  {
     role: "Health Coach",
     company: "Noom",
     dates: "Nov 2020 – Jan 2023",
